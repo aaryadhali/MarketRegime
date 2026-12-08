@@ -16,3 +16,10 @@ FRED_SERIES = [
     "SAHMREALTIME",
 ]
 
+GPR_URL= "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls"
+GPR_SERIES = [
+    "GPRD",
+    "GPRD_ACT",
+    "GPRD_THREAT"
+]
+
